@@ -1,0 +1,2 @@
+I have included in the x64c folder everything needed to recreate the release directory.
+All that is necessary is to include the libraries folder and for the release or debug build to run the files I included in the release folder are all necessary.
